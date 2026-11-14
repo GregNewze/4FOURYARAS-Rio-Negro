@@ -1,0 +1,13 @@
+codigo,tipo,nome,status,inicio,fim,dias
+14990000,cota,Manaus - Porto (para conferir com o train.csv),ok,1902-09-15,2014-12-30,41009
+14320001,cota,São Gabriel da Cachoeira - Rio Negro,ok,1982-08-07,2024-06-30,15304
+14480002,cota,Barcelos - Rio Negro,ok,1967-11-25,2024-06-30,20664
+14420000,cota,Serrinha - Rio Negro (Santa Isabel),ok,1977-08-10,2024-06-30,17127
+00067000,chuva,São Gabriel da Cachoeira (INMET),ok,1961-01-01,2018-07-31,12536
+00066000,chuva,Livramento (São Gabriel),ok,1977-12-19,2024-06-30,16374
+00065001,chuva,Tapuruquara (Santa Isabel do Rio Negro),ok,1982-08-05,2024-06-30,14624
+00063000,chuva,Cumaru (Barcelos),ok,1977-12-21,2024-06-30,16672
+00062002,chuva,Barcelos,ok,2015-11-02,2024-06-30,2958
+00162000,chuva,Carvoeiro (Barcelos),ok,1977-12-24,2024-06-30,16990
+00161002,chuva,Moura (Barcelos),ok,1979-01-21,2024-06-30,16483
+00260006,chuva,Novo Airão,ok,1982-05-15,2024-06-30,15379

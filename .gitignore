@@ -1,0 +1,15 @@
+# Gabarito confidencial do hackathon — nunca versionar
+test.csv
+# Saídas geradas por rodar_tudo.py (a submissão final fica em entregas/)
+*.pkl
+relatorio_revisao.html
+submission*.csv
+resultados_*.json
+graficos.json
+dados_reais/*_oficial.csv
+dados_reais/cpc_previsao_*.csv
+__pycache__/
+.venv/
+venv/
+.DS_Store
+!entregas/*.csv

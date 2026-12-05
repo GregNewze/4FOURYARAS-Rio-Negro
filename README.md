@@ -1,8 +1,53 @@
-# Previsão da seca do Rio Negro em Manaus
+<div align="center">
 
-Projeto do **Hackathon Samsung Ocean — trilha IA (Manaus, 14/11/2026)**: prever a cota diária do Rio Negro no Porto de Manaus de **1º de julho a 31 de dezembro de 2024**, usando só informação disponível até **30/06/2024**.
+# 4(FOUR)YARAS · Previsão da seca do Rio Negro
 
-> **Resultado atual (modelo M20):** fundo do rio previsto em **14,51 m** no fim de outubro de 2024, com cenário pessimista até 11,9 m. No teste com 34 anos passados (1990–2023), o M20 erra em média **1,58 m em outubro–novembro** e tem nota média **1,52**, contra 1,75 de usar só a média histórica.
+**Hackathon Samsung Ocean · trilha IA · Manaus, 14/11/2026**
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![LightGBM](https://img.shields.io/badge/modelo-LightGBM-2E7D32)
+![Dados](https://img.shields.io/badge/dados-ANA%20%2B%20NOAA-1E4D7B)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-C8A46E)
+
+</div>
+
+![Capa do relatório: o modelo para em 14,5 m](docs/img/capa.png)
+
+O desafio: prever a cota diária do Rio Negro no Porto de Manaus de **1º de julho a 31 de dezembro de 2024**, usando só informação disponível até **30/06/2024**.
+
+> **Resultado (modelo M20):** fundo do rio previsto em **14,51 m** no fim de outubro de 2024, com cenário pessimista até 11,9 m. No teste com 34 anos passados (1990–2023), o M20 erra em média **1,58 m em outubro–novembro** e tem nota média **1,52**, contra 1,75 de usar só a média histórica.
+
+## Equipe 4(FOUR)YARAS
+
+Érico · Henrique · Ian · Gabi
+
+## Resultados
+
+### A previsão para 2024
+
+Em azul, o rio observado até o corte de 30/06. Em verde, a previsão do M20 com a faixa pessimista–otimista. A linha pontilhada é a média histórica: em junho, ela dizia que o rio pararia perto de 18 m.
+
+![Previsão do M20 para julho a dezembro de 2024](docs/img/previsao_2024.png)
+
+### Testado em 34 anos sem ver a resposta
+
+Para cada ano de 1990 a 2023, o modelo foi treinado só com os anos anteriores e comparado com o que o rio fez. Barras menores são melhores; os triângulos marcam as grandes secas (1997, 2005, 2010, 2023).
+
+![Nota por ano: média histórica, M9 e M20](docs/img/teste_34_anos.png)
+
+### O que avisava a seca em junho
+
+Em 30/06/2024 a chuva e o Rio Negro lá em cima estavam normais. Só o **Solimões**, já 1,5–2,6 m abaixo do normal, e o **Atlântico quente** avisavam a seca. A faixa cinza é o intervalo histórico e a linha tracejada, a média.
+
+![Rios a montante até 30/06/2024 comparados com o histórico](docs/img/pistas_junho_2024.png)
+
+### O erro que encontramos: a "cola"
+
+A primeira versão tinha nota 0,57, boa demais. Ela usava a cota real de julho a dezembro como entrada, sem querer. Em vermelho, a previsão "com cola", colada no real; em marrom, a mesma previsão feita dia a dia, sem ver o futuro. Corrigir isso foi o que levou ao M20.
+
+![Comparação da previsão com e sem vazamento de dados em 2023](docs/img/erro_da_cola.png)
+
+O relatório completo, interativo e com todos os gráficos, é gerado em `relatorio_revisao.html` ao rodar o projeto.
 
 ---
 
@@ -11,8 +56,8 @@ Projeto do **Hackathon Samsung Ocean — trilha IA (Manaus, 14/11/2026)**: preve
 Precisa de Python 3.10 ou mais novo.
 
 ```bash
-git clone https://github.com/GregNewze/Hackathon-ML-RIO-NEGRO.git
-cd Hackathon-ML-RIO-NEGRO
+git clone https://github.com/GregNewze/4FOURYARAS-Rio-Negro.git
+cd 4FOURYARAS-Rio-Negro
 pip install -r requirements.txt
 python rodar_tudo.py
 ```
